@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberbanner — Tactics of the Ashen Vale</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #14100d radial-gradient(1200px 700px at 50% 38%, #2b2118 0%, #14100d 70%);
+    font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+  }
+  #stage {
+    position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+  }
+  canvas {
+    display: block; border-radius: 10px;
+    box-shadow: 0 24px 80px rgba(0,0,0,.75), 0 0 0 1px #4a3826, 0 0 90px rgba(255,140,40,.10);
+    cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
